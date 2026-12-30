@@ -71,5 +71,3 @@ npm start
 ```
 Full instructions: [src/README.md](src/README.md)
 
-## Learning outcomes
-After this lab, a student can describe the SDLC, document project requirements, read and draw three kinds of UML diagram, and use ESLint while knowing its limits.
