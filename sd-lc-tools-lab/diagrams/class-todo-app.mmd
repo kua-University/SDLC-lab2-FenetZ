@@ -1,0 +1,15 @@
+classDiagram
+    class User {
+        -int id
+        -String name
+        -String email
+        +addTask(task) void
+        +removeTask(taskId) void
+    }
+    class Task {
+        -int id
+        -String description
+        -boolean isCompleted
+        +markComplete() void
+    }
+    User "1" *-- "0..*" Task : has tasks

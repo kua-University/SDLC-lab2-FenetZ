@@ -1,0 +1,21 @@
+{
+  "name": "sd-lc-tools-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SDLC tools lab: ESLint practice",
+  "scripts": {
+    "lint": "eslint refactored.js",
+    "lint:fix": "eslint refactored.js --fix",
+    "lint:original": "eslint messy-add.js say-hello-original.js",
+    "start": "node refactored.js"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@stylistic/eslint-plugin": "^6.1.2",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1"
+  },
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  }
+}

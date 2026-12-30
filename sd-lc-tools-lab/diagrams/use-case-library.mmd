@@ -1,0 +1,12 @@
+%% Mermaid has no native use case diagram, so this uses a flowchart.
+flowchart LR
+    M["Member (actor)"]
+    L["Librarian (actor)"]
+    subgraph LMS[Library Management System]
+        S([Search Catalog])
+        B([Borrow Book])
+        R([Return Book])
+        A([Add Book])
+    end
+    M --- S & B & R
+    B & R & A --- L

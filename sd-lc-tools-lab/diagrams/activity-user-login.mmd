@@ -1,0 +1,19 @@
+flowchart TD
+    yZLz69Za9y4ZKSAVsEBV_1["Start"]
+    yZLz69Za9y4ZKSAVsEBV_3("Enter cardinals")
+    yZLz69Za9y4ZKSAVsEBV_5("validate credentials")
+    yZLz69Za9y4ZKSAVsEBV_8["credentialsvalid?"]
+    yZLz69Za9y4ZKSAVsEBV_14("show error message")
+    yZLz69Za9y4ZKSAVsEBV_16("Retry login")
+    yZLz69Za9y4ZKSAVsEBV_18("Show dashboard")
+    yZLz69Za9y4ZKSAVsEBV_20["End"]
+    yZLz69Za9y4ZKSAVsEBV_19["Start 2"]
+
+    yZLz69Za9y4ZKSAVsEBV_1 --> yZLz69Za9y4ZKSAVsEBV_3
+    yZLz69Za9y4ZKSAVsEBV_1 --> yZLz69Za9y4ZKSAVsEBV_16
+    yZLz69Za9y4ZKSAVsEBV_3 --> yZLz69Za9y4ZKSAVsEBV_5
+    yZLz69Za9y4ZKSAVsEBV_5 --> yZLz69Za9y4ZKSAVsEBV_8
+    yZLz69Za9y4ZKSAVsEBV_8 --> yZLz69Za9y4ZKSAVsEBV_14
+    yZLz69Za9y4ZKSAVsEBV_8 --> yZLz69Za9y4ZKSAVsEBV_18
+    yZLz69Za9y4ZKSAVsEBV_14 --> yZLz69Za9y4ZKSAVsEBV_16
+    yZLz69Za9y4ZKSAVsEBV_18 --> yZLz69Za9y4ZKSAVsEBV_20

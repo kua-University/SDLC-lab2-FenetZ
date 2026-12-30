@@ -1,0 +1,17 @@
+@startuml
+left to right direction
+actor Member
+actor Librarian
+rectangle "Library Management System" {
+  usecase "Search Catalog" as S
+  usecase "Borrow Book" as B
+  usecase "Return Book" as R
+  usecase "Add Book" as A
+}
+Member -- S
+Member -- B
+Member -- R
+B -- Librarian
+R -- Librarian
+A -- Librarian
+@enduml
