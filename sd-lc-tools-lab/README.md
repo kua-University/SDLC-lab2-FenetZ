@@ -8,7 +8,7 @@
 - [Tools used](#tools-used)
 - [Repository structure](#repository-structure)
 - [Running the exercise](#running-the-exercise)
-- [Learning outcomes](#learning-outcomes)
+
 
 ## Overview
 This assignment applies software engineering tools to two tasks: planning and modelling software, and improving JavaScript code with a linter.
