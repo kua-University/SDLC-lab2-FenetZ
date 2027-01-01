@@ -40,9 +40,6 @@ One user owns zero or more tasks. Composition (filled diamond) means a task is d
 ### Activity diagram: User Login
 ![Activity diagram](diagrams/activity-user-login.png)
 
-Invalid credentials show an error and allow another attempt.
-
-Each diagram has an editable `.drawio` file in [diagrams/](diagrams/). Earlier drafts are kept in [diagrams/originals/](diagrams/originals/).
 
 ## Part 2: Code editors and linters
 - [Editor and linter notes](docs/editor-and-linter-notes.md)
